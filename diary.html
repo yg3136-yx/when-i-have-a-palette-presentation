@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Three moments from Linlin’s Art Diary: longing, encounter, and expression.">
+  <title>Linlin’s Three Diaries — when I have a palette</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='22' cy='24' r='18' fill='%23ECAF68'/%3E%3Ccircle cx='42' cy='24' r='18' fill='%23D97955'/%3E%3Ccircle cx='32' cy='42' r='18' fill='%233E7058'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="diary.css">
+</head>
+<body>
+  <a class="skip-link" href="#chapters">Skip to the three diary chapters</a>
+  <header class="diary-header">
+    <a class="brand" href="index.html" aria-label="Back to when I have a palette">
+      <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span>when I have a palette</span>
+    </a>
+    <div class="header-note"><span>Three diaries · one screen</span><strong>From Seeing to Showing</strong></div>
+    <a class="back-link" href="index.html">View the full project</a>
+  </header>
+
+  <main id="chapters" class="presentation-stage" aria-labelledby="page-title">
+    <div class="stage-title">
+      <p class="eyebrow">Linlin’s Art Diary</p>
+      <h1 id="page-title">Three moments. One journey.</h1>
+      <p>Choose any diary to see what changes for Linlin.</p>
+    </div>
+
+    <div class="single-screen-chapters">
+      <button class="screen-chapter chapter-one" type="button" data-open-entry="0" aria-haspopup="dialog">
+        <span class="panel-shade" aria-hidden="true"></span>
+        <span class="screen-number">01</span>
+        <span class="screen-copy">
+          <small>Before access · Longing</small>
+          <strong>The world<br>I have not seen</strong>
+          <em>“But what does a museum look like?”</em>
+          <span class="screen-meaning">Art feels far away.</span>
+        </span>
+        <span class="open-cue">Open diary</span>
+      </button>
+
+      <button class="screen-chapter chapter-two" type="button" data-open-entry="1" aria-haspopup="dialog">
+        <span class="panel-shade" aria-hidden="true"></span>
+        <span class="screen-number">02</span>
+        <span class="screen-copy">
+          <small>A new encounter · Access</small>
+          <strong>A window<br>arrives</strong>
+          <em>“Tomorrow, we can see the museums.”</em>
+          <span class="screen-meaning">Art becomes reachable.</span>
+        </span>
+        <span class="open-cue">Open diary</span>
+      </button>
+
+      <button class="screen-chapter chapter-three" type="button" data-open-entry="2" aria-haspopup="dialog">
+        <span class="panel-shade" aria-hidden="true"></span>
+        <span class="screen-number">03</span>
+        <span class="screen-copy">
+          <small>After learning · Expression</small>
+          <strong>A place<br>I know</strong>
+          <em>“My picture looks like my place.”</em>
+          <span class="screen-meaning">Her own world gains value.</span>
+        </span>
+        <span class="open-cue">Open diary</span>
+      </button>
+    </div>
+
+    <div class="stage-message">
+      <span>Our message</span>
+      <p>Art Beyond Borders brings distant art closer—and helps Linlin recognize the artistic value of the world already around her.</p>
+    </div>
+  </main>
+
+  <dialog class="entry-dialog" data-entry-dialog aria-labelledby="entry-title">
+    <div class="reader-shell">
+      <button class="reader-close" type="button" data-close-entry aria-label="Close diary entry">×</button>
+      <div class="reader-progress" aria-label="Diary progress">
+        <span class="active"></span><span></span><span></span>
+      </div>
+      <article class="reader-visual" data-reader-visual aria-label="Photographic background for this diary entry"></article>
+      <article class="reader-content">
+        <p class="reader-kicker" data-reader-kicker></p>
+        <h2 id="entry-title" data-reader-title></h2>
+        <div class="reader-diary" data-reader-diary></div>
+        <div class="reader-meaning">
+          <span>What this entry reveals</span>
+          <p data-reader-reveal></p>
+        </div>
+        <div class="reader-response">
+          <span>The app’s response</span>
+          <p data-reader-response></p>
+        </div>
+      </article>
+      <aside class="presenter-takeaway">
+        <span>Presentation takeaway</span>
+        <blockquote data-reader-takeaway></blockquote>
+      </aside>
+      <nav class="reader-nav" aria-label="Diary navigation">
+        <button type="button" data-prev-entry>Previous chapter</button>
+        <span><b data-reader-current>1</b> / 3</span>
+        <button type="button" data-next-entry>Next chapter</button>
+      </nav>
+    </div>
+  </dialog>
+
+  <script src="diary.js"></script>
+</body>
+</html>
